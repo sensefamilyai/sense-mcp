@@ -3,8 +3,8 @@
   "name": "ai.getsense/sense",
   "title": "Sense Family Organizer",
   "description": "Family calendar, reminders, lists, chores, rewards, recipes and meal plans for your whole family.",
-  "version": "1.0.0",
-  "websiteUrl": "https://getsense.ai/developer/mcp-setup",
+  "version": "1.0.1",
+  "websiteUrl": "https://getsense.ai/developer/mcp-setup?utm_source=mcp-registry&utm_medium=referral&utm_campaign=sense-mcp",
   "repository": {
     "url": "https://github.com/sensefamilyai/sense-mcp",
     "source": "github"
@@ -13,7 +13,9 @@
     {
       "src": "https://getsense.ai/assets/senseai-icon-2x.png",
       "mimeType": "image/png",
-      "sizes": ["140x140"]
+      "sizes": [
+        "140x140"
+      ]
     }
   ],
   "remotes": [

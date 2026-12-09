@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://getsense.ai/developer/"><img src="assets/banner.png" alt="Sense: your family plan in every AI tool. The official Sense MCP server for Claude, ChatGPT, Cursor and Home Assistant." width="100%"></a>
+  <a href="https://getsense.ai/developer/?utm_source=github&utm_medium=referral&utm_campaign=sense-mcp"><img src="assets/banner.png" alt="Sense: your family plan in every AI tool. The official Sense MCP server for Claude, ChatGPT, Cursor and Home Assistant." width="100%"></a>
 </p>
 
 <p align="center">
@@ -11,7 +11,12 @@
 
 # Sense MCP server
 
-**The official MCP server for [Sense](https://getsense.ai), the AI family organizer.** It connects your family calendar, reminders, lists, chores, rewards, recipes and meal plans to Claude, ChatGPT, Cursor, VS Code, Home Assistant or your own scripts.
+<p align="center">
+  <a href="https://cursor.com/en/install-mcp?name=sense&config=eyJ1cmwiOiJodHRwczovL2FwaS5nZXRzZW5zZS5haS9tY3AvIn0%3D"><img src="https://cursor.com/deeplink/mcp-install-dark.svg" alt="Add Sense to Cursor" height="32"></a>
+  <a href="https://vscode.dev/redirect/mcp/install?name=sense&config=%7B%22type%22%3A%22http%22%2C%22url%22%3A%22https%3A%2F%2Fapi.getsense.ai%2Fmcp%2F%22%7D"><img src="https://img.shields.io/badge/VS_Code-Install_Sense-0098FF?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="Install Sense in VS Code" height="32"></a>
+</p>
+
+**The official MCP server for [Sense](https://getsense.ai?utm_source=github&utm_medium=referral&utm_campaign=sense-mcp), the AI family organizer.** It connects your family calendar, reminders, lists, chores, rewards, recipes and meal plans to Claude, ChatGPT, Cursor, VS Code, Home Assistant or your own scripts.
 
 - Hosted by Sense at `https://api.getsense.ai/mcp/`, so there's nothing to install or run
 - Sign in with OAuth 2.1 (PKCE). You never paste a password into a config file
@@ -24,7 +29,7 @@
 
 ## Quick start
 
-You need a Sense account on the Premium plan (there's a free trial). [Get Sense](https://getsense.ai/download).
+You need a Sense account on the Premium plan (there's a free trial). [Get Sense](https://getsense.ai/download?utm_source=github&utm_medium=referral&utm_campaign=sense-mcp).
 
 ### Claude Code
 
@@ -50,7 +55,9 @@ Sense is in the ChatGPT plugin directory: [add Sense to ChatGPT](https://chatgpt
 
 ### Cursor, VS Code, Windsurf and other clients
 
-Add a remote (streamable HTTP) server with this URL. Clients that support MCP OAuth will open the Sense sign-in page:
+One click: [Add to Cursor](https://cursor.com/en/install-mcp?name=sense&config=eyJ1cmwiOiJodHRwczovL2FwaS5nZXRzZW5zZS5haS9tY3AvIn0%3D) or [Install in VS Code](https://vscode.dev/redirect/mcp/install?name=sense&config=%7B%22type%22%3A%22http%22%2C%22url%22%3A%22https%3A%2F%2Fapi.getsense.ai%2Fmcp%2F%22%7D). Either opens the client with Sense filled in.
+
+Or add a remote (streamable HTTP) server with this URL. Clients that support MCP OAuth will open the Sense sign-in page:
 
 ```json
 {
@@ -138,7 +145,7 @@ Your agent can call `tools/list` for the full set with descriptions and input sc
   </tr>
 </table>
 
-Code for each is on [getsense.ai/developer](https://getsense.ai/developer/).
+Code for each is on [getsense.ai/developer](https://getsense.ai/developer/?utm_source=github&utm_medium=referral&utm_campaign=sense-mcp).
 
 ## Show it on a wall screen, including a Skylight
 
@@ -166,12 +173,12 @@ When a limit is hit the server returns `429` with a `Retry-After` header.
 - Access tokens last one hour. Refresh tokens rotate on every use, and a reused refresh token revokes the whole grant
 - `read` and `write` scopes. A read-only grant can only call read-only tools
 - Disconnect any app from **Settings > Connected apps**, or delete an API token from **Settings > Developer**
-- [Privacy and terms](https://getsense.ai/terms-privacy)
+- [Privacy and terms](https://getsense.ai/terms-privacy?utm_source=github&utm_medium=referral&utm_campaign=sense-mcp)
 
 ## Links
 
-- Setup guide: https://getsense.ai/developer/mcp-setup
-- Build ideas (Home Assistant, NFC tags, receipt printers, screen-time plugs): https://getsense.ai/developer/
-- Help and support: https://getsense.ai/contact
+- Setup guide: [getsense.ai/developer/mcp-setup](https://getsense.ai/developer/mcp-setup?utm_source=github&utm_medium=referral&utm_campaign=sense-mcp)
+- Build ideas (Home Assistant, NFC tags, receipt printers, screen-time plugs): [getsense.ai/developer/](https://getsense.ai/developer/?utm_source=github&utm_medium=referral&utm_campaign=sense-mcp)
+- Help and support: [getsense.ai/contact](https://getsense.ai/contact?utm_source=github&utm_medium=referral&utm_campaign=sense-mcp)
 
 This repository holds the public docs, registry metadata and examples for the hosted server. Issues and feature requests are welcome.
