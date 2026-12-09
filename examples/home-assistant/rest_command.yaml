@@ -1,0 +1,19 @@
+# configuration.yaml
+# Put `sense_auth: Bearer <your token>` in secrets.yaml, then call
+# rest_command.sense_add_grocery with `item: Milk` from any automation,
+# button, NFC tag or voice command.
+rest_command:
+  sense_add_grocery:
+    url: https://api.getsense.ai/mcp/
+    method: post
+    headers:
+      Authorization: !secret sense_auth
+      Accept: "application/json, text/event-stream"
+    content_type: application/json
+    payload: >-
+      {"jsonrpc": "2.0", "id": 1, "method": "tools/call",
+       "params": {"name": "add_to_shopping_list",
+                  "arguments": {"items": [{{ item | to_json }}]}}}
+
+# The same shape works for other tools: complete_chore takes a chore_id
+# from get_chores, create_reminder takes a title.
