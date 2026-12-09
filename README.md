@@ -155,7 +155,7 @@ Anything your agent adds lands in the Sense family calendar. To put that calenda
 - **Home Assistant:** add the feed as a calendar, or call the MCP endpoint with an API token and poll `get_changes` (see [`examples/`](examples/)). Then use any calendar card, such as a week planner or Skylight-style card, on a wall tablet.
 - **A spare iPad or Android tablet:** Sense Hub turns it into a family wall display with no build at all.
 
-Skylight and Cozi don't publish an official API. Community MCP servers for them work by signing in to the private app API with your account password. Sense is an official, OAuth-based server that won't break when an app update changes the backend.
+Skylight and Cozi don't publish an official API. Community MCP servers for Skylight work through its private app API, so an app update can break them, and several ask for your Skylight password. Sense is an official server with OAuth sign-in.
 
 ## Limits
 
