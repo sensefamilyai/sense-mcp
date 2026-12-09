@@ -1,3 +1,14 @@
+<p align="center">
+  <a href="https://getsense.ai/developer/"><img src="assets/banner.png" alt="Sense: your family plan in every AI tool. The official Sense MCP server for Claude, ChatGPT, Cursor and Home Assistant." width="100%"></a>
+</p>
+
+<p align="center">
+  <a href="https://registry.modelcontextprotocol.io/v0/servers?search=ai.getsense"><img src="https://img.shields.io/badge/MCP%20Registry-ai.getsense%2Fsense-4d5fa8" alt="MCP Registry: ai.getsense/sense"></a>
+  <a href="https://chatgpt.com/plugins/plugin_asdk_app_6acd79cbe8b88191a90ba68ba26db168"><img src="https://img.shields.io/badge/ChatGPT-plugin-1d1d1f" alt="ChatGPT plugin"></a>
+  <img src="https://img.shields.io/badge/auth-OAuth%202.1-4d5fa8" alt="OAuth 2.1">
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-55565b" alt="MIT license"></a>
+</p>
+
 # Sense MCP server
 
 **The official MCP server for [Sense](https://getsense.ai), the AI family organizer.** It connects your family calendar, reminders, lists, chores, rewards, recipes and meal plans to Claude, ChatGPT, Cursor, VS Code, Home Assistant or your own scripts.
@@ -113,6 +124,21 @@ Both accept OAuth tokens and API tokens.
 | Polling | `get_changes`: one version token per area, so a display can check every 15 to 30 seconds for free |
 
 Your agent can call `tools/list` for the full set with descriptions and input schemas.
+
+## What people build with it
+
+<table>
+  <tr>
+    <td width="50%"><img src="assets/tv-chores.webp" alt="A TV turns on only after the kids' chores are checked off in Sense"><br><b>No screen time until the chores are done.</b> A smart plug keeps the TV off until every chore for today is checked off.</td>
+    <td width="50%"><img src="assets/receipt-printer.webp" alt="A receipt printer by the door prints tomorrow's plan from Sense"><br><b>Tomorrow's plan, printed by the door.</b> Every night at 9, a receipt printer prints tomorrow's events and chores.</td>
+  </tr>
+  <tr>
+    <td width="50%"><img src="assets/nfc-dog-bowl.webp" alt="An NFC tag by the dog bowl marks the feeding chore done"><br><b>Tap to finish a chore.</b> An NFC tag by the dog bowl completes "Feed Biscuit".</td>
+    <td width="50%"><img src="assets/pantry-scanner.webp" alt="A barcode scanner on a pantry shelf adds an empty box to the grocery list"><br><b>Scan the empty box.</b> A barcode scanner on the pantry shelf adds it to the grocery list.</td>
+  </tr>
+</table>
+
+Code for each is on [getsense.ai/developer](https://getsense.ai/developer/).
 
 ## Show it on a wall screen, including a Skylight
 
